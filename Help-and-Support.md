@@ -1,60 +1,52 @@
 # Help and Support
 
-Choose the support channel based on the kind of question you have.
+Choose the support channel based on the kind of problem you have.
 
-## Repository or Starter-File Problem
+## Assignment Requirement or Grade Question
 
-Use the `it140-projects` **Issues** area for a technical problem with the provided repository, starter files, documentation, or course tools:
+Contact your instructor through the course-approved D2L Brightspace channel for:
 
-https://github.com/GC-STEM/it140-projects/issues
+- Requirements or rubric interpretation
+- Submission questions
+- Grading or instructor feedback
+- Deadlines or accommodations
+- Questions specific to your own graded work
 
-Examples:
+## Repository Problem
 
-- A provided file is missing
-- A repository link is broken
-- A starter file does not open correctly
-- A README instruction contains a technical error
-- A course-provided command fails in the supported environment
+Use the repository **Issues** area for a reproducible technical problem with:
 
-Before posting, search existing Issues for the same problem.
+- Starter files
+- Repository instructions
+- Broken links/assets
+- Project Checks workflow
+- Course-managed repository configuration
 
-## Repository-Related Question
+Do not post a completed graded solution in an Issue.
 
-Use the `it140-projects` **Discussions** area for repository-related questions when appropriate:
+## Repository Workflow Question
 
-https://github.com/GC-STEM/it140-projects/discussions
+Use repository **Discussions** when a repository-related explanation may help
+other students too.
 
-Do not ask for or post complete graded solutions.
+## Course IDE / Setup Problem
 
-## Course-Content Question
+Return to the Module One Setup Tasks support material when the problem involves:
 
-If your question is about Python, course concepts, or material that is not specific to this repository, use your section's **General Questions** discussion topic or the support channel identified by your instructor.
+- VS Code configuration
+- Git/GitHub authentication
+- Draw.io support
+- Python environment
+- CVD/local IDE setup
 
-## Submission, Grading, Deadline, or Feedback Question
+## Before Asking for Help
 
-Contact your instructor through D2L Brightspace for questions about:
+Include:
 
-- What was submitted
-- Grades
-- Rubric feedback
-- Deadlines
-- Extensions or accommodations
-- Whether a particular file meets an instructor expectation
-
-## Account or University-System Problem
-
-Use the university support channel identified in your course for problems with systems such as account access, Brightspace, or service access.
-
-## Include Useful Technical Details
-
-When reporting a technical problem, include:
-
-- Module and activity
-- CVD or local operating system
-- File or command involved
-- What you expected
-- What actually happened
+- Which module/checkpoint you are working on
+- File name
+- Exact command you ran, if applicable
 - Exact error message
-- What you already tried
+- What you expected to happen
 
-Do not post passwords, authentication codes, access tokens, student identification numbers, private contact information, or completed graded solutions.
+Do not include passwords, tokens, or other secrets.

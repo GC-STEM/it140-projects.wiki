@@ -1,70 +1,66 @@
 # Project One Design
 
-Project One is about designing the game before building it.
+Project One is the **Module Five Analyze + Design checkpoint**. The final game
+code is not the graded deliverable yet.
 
-## Storyboard
+## Required Project One Submissions
 
-The storyboard gives another person the basic concept of your game.
+1. `design/game_storyboard.md`
+2. `design/game_map.drawio`
+3. `design/move.pseudo`
+4. `design/get_item.pseudo`
 
-It should identify the required:
+## Storyboard and Map
 
-- Theme
-- Storyline
-- Rooms
-- Items
-- Villain
+The design must establish your own game world, including:
 
-The storyboard is not a place to write the complete Python program.
+- Theme and storyline
+- At least eight rooms
+- At least six items for the minimum eight-room design
+- One item in every room except the start room and villain room
+- Start room with no item
+- Villain room with no item
+- Winnable placement of rooms/items/villain
 
-## World Map
+The map later becomes the main source for the Project Two room/item dictionary.
 
-The map turns the room list into a navigable game world.
+## Move and Get-Item Pseudocode
 
-Use it to answer questions such as:
+The course provides flowcharts for these processes. Use them to reason about:
 
-- Which room is north of this room?
-- Can the player return in the opposite direction?
-- Where is each item located?
-- Which room contains the villain?
-- Can the player reach every required item before the villain blocks progress?
+- Input
+- Validation
+- Valid and invalid paths
+- Output
+- Decision branching
+- Repetition
 
-The current Project One requirements specify minimum room and item counts and special rules for the start and villain rooms. Check the current Guidelines and Rubric for the exact requirements.
+Write pseudocode, not Python.
 
-## Move Pseudocode
+## Project One Rubric
 
-Move pseudocode explains the logic for one of the two main player actions.
+| Criterion | Weight |
+| --- | ---: |
+| Storyboard: Theme and Map | 20% |
+| Pseudocode: Logical Steps and Functionality | 30% |
+| Pseudocode: Input / Output | 20% |
+| Pseudocode: Program Flow | 25% |
+| Clear Communication | 5% |
 
-A good design makes clear:
+## Consistency Matters
 
-- What input is needed
-- How a requested direction is checked
-- What changes after a valid move
-- What happens after an invalid move
-- What the player is told
-- How the process fits into repeated gameplay
+The four files should describe one game. Check room, item, and villain names
+before submitting.
 
-## Get-Item Pseudocode
+A useful final design test is to trace a complete winning route through the map
+while asking whether the movement and get-item pseudocode could support each
+step.
 
-Get-item pseudocode describes the other main action.
+## What Happens to the Design Later?
 
-It should make clear:
+- **Module Six:** `move.pseudo` helps you think about a reduced movement
+  implementation, but the milestone uses its own sample dictionary.
+- **Module Seven:** all four Project One artifacts return as implementation
+  inputs for the final game.
 
-- What item the player asks to get
-- How the request is validated against the current room
-- What changes in inventory after a valid request
-- What happens after an invalid request
-- What output the player receives
-
-## Keep the Four Artifacts Consistent
-
-The most important design check is consistency.
-
-If your storyboard says an item is in one room but your map places it elsewhere, the later code has no single design to follow.
-
-Before submitting, compare all four files side by side in VS Code and resolve any differences.
-
-## Do Not Skip Design Because You Already Know Some Python
-
-Project One evaluates the design artifacts. Coding the final game early does not replace the required storyboard, map, or pseudocode.
-
-The design work also makes Project Two easier because you already know what world and logic you intend to build.
+Do not overwrite your design with the milestone sample world.

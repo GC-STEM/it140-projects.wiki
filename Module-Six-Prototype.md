@@ -1,52 +1,65 @@
 # Module Six Prototype
 
-The Module Six Milestone is a **prototype**, not the final game.
+The Module Six Milestone is a **reduced Construct + Test checkpoint**.
 
-## What the Milestone Focuses On
+## Why the Prototype Is Smaller
 
-The milestone uses a small provided room dictionary and asks you to make movement work.
+The final game has many interacting concerns: world data, movement, items,
+inventory, a villain, winning, losing, functions, and validation.
 
-The important ideas are:
+The milestone temporarily removes most of those concerns so you can get one
+important slice working first.
 
-- Current-room state
-- Valid room-to-room movement
-- A gameplay loop
+## Included
+
+- Provided three-room dragon dictionary
+- Current-room output
+- Movement commands
+- `exit`
+- Gameplay loop
 - Decision branching
 - Input validation
-- An exit condition
-- Debugging
+- Debugging/readability
 
-## What the Milestone Leaves Out
+## Not Included Yet
 
-The simplified milestone does not yet require the full Project Two behavior for:
+- Your Project One map
+- Items/inventory
+- Villain
+- Get-item commands
+- Final win/loss logic
 
-- Your complete Project One map
-- All project items
-- Inventory collection
-- The villain outcome
-- Winning by collecting all required items
-- Losing by reaching the villain too early
+## Milestone Rubric
 
-That missing behavior is intentional. The goal is to get one part working before combining everything.
+| Criterion | Weight |
+| --- | ---: |
+| Functionality | 30% |
+| Gameplay Loop | 10% |
+| Decision Branching | 20% |
+| Input Validation | 20% |
+| Debugging | 10% |
+| Industry Standard Best Practices | 10% |
 
-## Use Project One as a Design Reference
+## Use Project One Without Replacing the Milestone Scenario
 
-Your Project One move pseudocode can help you think about the movement logic. However, the milestone has its own required simplified scenario and provided dictionary.
+Your Project One movement pseudocode can help you think about validation,
+branching, state updates, and repetition.
 
-When the milestone directions and your custom game design differ, follow the milestone directions for the graded milestone file.
+However, the milestone's graded behavior comes from its current Guidelines and
+Rubric and uses the provided small dictionary.
 
-## Keep the Prototype Separate
+## Handoff to Project Two
 
-The repository stores the milestone in:
+Carry forward:
 
-`prototype/move_between_rooms.py`
+- Programming patterns that worked
+- Debugging lessons
+- Instructor feedback
 
-The final game is built later in:
+Do not carry forward as final requirements:
 
-`src/text_based_game.py`
+- The three-room sample world
+- The movement-only scope
+- The `exit` ending
 
-Keeping both files lets you compare the smaller prototype with the complete program without overwriting your milestone submission.
-
-## After the Milestone
-
-Review instructor feedback before starting Project Two. A movement or validation problem found in the milestone may be easier to fix while the program is still small.
+Project Two returns to your own Project One design and expands the system.

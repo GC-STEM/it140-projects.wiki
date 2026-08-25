@@ -1,67 +1,83 @@
 # IT 140 Projects Wiki
 
-Welcome to the **IT 140 Projects** wiki for the text-based adventure game developed across Modules Five, Six, and Seven.
+Welcome to the supplemental Wiki for the text-based adventure game developed
+across **Modules Five, Six, and Seven**.
 
-> **Start with the repository README.** The README and phase README files contain the current step-by-step project workflow. This wiki provides supplemental explanations, examples of process, and troubleshooting guidance.
+> Start with the repository `README.md`. The repository contains the current
+> step-by-step workflow. This Wiki explains how the three graded checkpoints
+> connect and provides additional process guidance.
 
 ## One Repository, Three Graded Checkpoints
 
-You create one personal `it140-projects` repository in Module Five and continue using it through Module Seven.
+| Module | Activity | SDLC work | Graded submission |
+| --- | --- | --- | --- |
+| 5 | Project One | Analyze + Design | Storyboard, map, move pseudocode, get-item pseudocode |
+| 6 | Module Six Milestone | Construct + Test reduced prototype | `move_between_rooms.py` |
+| 7 | Project Two | Construct + Test complete game | `text_based_game.py` |
 
-| Module | Activity | Main work |
-| --- | --- | --- |
-| **5** | Project One | Design the game: storyboard, map, move pseudocode, get-item pseudocode |
-| **6** | Module Six Milestone | Build a simplified movement prototype |
-| **7** | Project Two | Build and test the complete game |
+Create one personal `it140-projects` repository in Module Five and keep using
+it through Module Seven.
 
-See [[Project Workflow and SDLC]] for how the three activities connect.
+## The Most Important Handoff Rule
+
+The Module Six milestone uses a **small provided dragon-game dictionary** to
+practice movement, loops, branching, validation, and debugging.
+
+It does **not** replace your Project One design.
+
+In Project Two, return to your own Project One rooms, items, villain, map, and
+pseudocode. Reuse useful programming lessons from the milestone, not its sample
+world or `exit` ending.
 
 ## Where Should I Start?
 
-### I am in Module Five
+### Module Five
 
-Start with the repository README, then use:
+Use:
 
-- [[Project One Design]]
-- The repository `analysis/README.md`
-- The repository `design/README.md`
+- Repository `README.md`
+- Repository `analysis/README.md`
+- Repository `design/README.md`
+- [Project One Design](Project-One-Design)
 
-### I am in Module Six
+### Module Six
 
-Do **not** create another repository. Open the same personal `it140-projects` repository and see:
+Open the same repository and use:
 
-- [[Module Six Prototype]]
-- The repository `prototype/README.md`
+- Repository `prototype/README.md`
+- [Module Six Prototype](Module-Six-Prototype)
+- [Testing and Debugging](Testing-and-Debugging)
 
-### I am in Module Seven
+### Module Seven
 
-Continue in the same repository and see:
+Continue in the same repository and use:
 
-- [[Project Two Final Game]]
-- [[Testing and Debugging]]
-- The repository `src/README.md`
-- The repository `tests/README.md`
+- Repository `src/README.md`
+- Repository `tests/README.md`
+- [Project Two Final Game](Project-Two-Final-Game)
+- [Testing and Debugging](Testing-and-Debugging)
 
 ## Wiki Pages
 
-- [[Project Workflow and SDLC]] — Understand how Design, Prototype, Construction, and Test are spread across three modules.
-- [[Project One Design]] — Review the purpose of the storyboard, map, and pseudocode.
-- [[Module Six Prototype]] — Understand what the simplified prototype includes and what it intentionally leaves out.
-- [[Project Two Final Game]] — Move from your own design to the complete Python game.
-- [[Working with Project Files in VS Code]] — Open and edit Markdown, Draw.io, pseudocode, and Python files.
-- [[Git and GitHub Workflow]] — Save work and continue across modules or computers.
-- [[Testing and Debugging]] — Test one requirement at a time and use your map to plan playthroughs.
-- [[Sources Citations and AI Use]] — Use outside help without losing ownership of your work.
-- [[Help and Support]] — Choose the right support channel.
-- [[FAQ]] — Answers to common project-repository questions.
+- [Project Workflow and SDLC](Project-Workflow-and-SDLC)
+- [Project One Design](Project-One-Design)
+- [Module Six Prototype](Module-Six-Prototype)
+- [Project Two Final Game](Project-Two-Final-Game)
+- [Working with Project Files in VS Code](Working-with-Project-Files-in-VS-Code)
+- [Git and GitHub Workflow](Git-and-GitHub-Workflow)
+- [Testing and Debugging](Testing-and-Debugging)
+- [Sources Citations and AI Use](Sources-Citations-and-AI-Use)
+- [Help and Support](Help-and-Support)
+- [FAQ](FAQ)
 
 ## Source Priority
 
-The wiki is supplemental. When sources differ, use this order:
+When sources differ, use this order:
 
-1. The current activity **Guidelines and Rubric** in D2L Brightspace
-2. Instructions from your instructor
-3. The current repository README and phase README files
-4. This wiki
+1. Current activity Guidelines and Rubric in D2L Brightspace
+2. Instructor directions
+3. Current repository README and phase README files
+4. This Wiki
 
-Assignment submission, grading, deadlines, accommodations, and instructor feedback remain in D2L Brightspace.
+Submission, grading, deadlines, accommodations, and instructor feedback remain
+in D2L Brightspace.

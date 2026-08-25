@@ -1,73 +1,61 @@
 # Testing and Debugging
 
-Testing is easier when you know exactly what behavior you are checking.
+Testing appears in both coding checkpoints, but the scope changes.
 
-## Test One Requirement at a Time
+## Module Six
 
-Instead of only playing the game randomly, create small tests for specific behavior.
+Test the small movement prototype against the provided three-room scenario.
 
-Examples:
+Focus on:
 
-- One valid movement command
-- One invalid movement command
-- One valid item command
-- One invalid item command
-- One inventory update
-- One winning playthrough
-- One losing playthrough
+- Valid movement
+- Invalid direction
+- Invalid command
+- `exit`
+- Loop termination
 
-This makes it easier to identify which part failed.
+Because the data is fixed, you can repeat the same command sequence while
+isolating defects.
 
-## Use Your Map as a Test Tool
+## Module Seven
 
-Your Project One map is more than a design picture. It gives you known expected room transitions.
+The final game is student-specific, so use your Project One map as a test model.
 
-For a movement test:
+Plan cases for:
 
-1. Identify the starting room.
-2. Pick one direction shown on your map.
-3. Predict the destination room.
-4. Run the command.
-5. Compare the actual room with the expected room.
+- Valid and invalid movement
+- Valid and invalid item requests
+- Inventory updates
+- Status/function output
+- Complete winning path
+- Complete losing path
 
-If they differ, compare the map, dictionary, and movement branch.
+## Use Known Paths
 
-## Test Invalid Input
+Do not rely only on casual exploration. Write down a path that should win and a
+path that should lose, then replay them after meaningful code changes.
 
-Input validation is part of both the milestone and Project Two.
+## Debug One Problem at a Time
 
-Try commands that should not work, such as a direction not connected to the current room or an item that is not in the current room.
+Use this cycle:
 
-A good invalid-input test checks two things:
+> **Reproduce → Locate → Change one thing → Retest**
 
-- The player receives an appropriate response.
-- The game state does not change as though the invalid command had succeeded.
+If the first incorrect behavior occurs before the visible failure, fix that
+earlier step rather than patching only the final symptom.
 
-## Test Complete Endings
+## Design Defects vs Code Defects
 
-For Project Two, create two planned routes:
+Sometimes testing reveals that the implementation matches the pseudocode but
+the pseudocode itself is wrong or incomplete.
 
-- A route that collects all required items before reaching the villain
-- A route that reaches the villain too early
+In that case, update the design first, then make the code match the corrected
+design. That preserves SDLC traceability.
 
-Both outcomes need to work.
+## Automated Repository Checks
 
-## Debugging Cycle
+GitHub Actions checks basic completion and structure. It cannot know whether
+every student's unique map is winnable or whether every final-game path is
+correct.
 
-Use a small cycle:
-
-> **Reproduce → Locate → Change one thing → Test again**
-
-When a test fails:
-
-1. Repeat the same failure.
-2. Read the current values or output carefully.
-3. Find the earliest place where behavior differs from what you expected.
-4. Make one focused change.
-5. Rerun the same test before trying something else.
-
-Large groups of changes make it harder to know which change fixed or caused a problem.
-
-## Keep Notes When Useful
-
-The repository includes `tests/game_test_plan.md` for optional manual test notes. Recording a few planned tests can save time when you return to the project later.
+Manual requirement-based testing remains necessary.

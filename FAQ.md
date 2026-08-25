@@ -1,59 +1,68 @@
 # FAQ
 
-## Do I create a new repository for Project Two?
+## Do I create a new repository in Modules Six and Seven?
 
-No. Create one personal `it140-projects` repository in Module Five and continue using it for the Module Six Milestone and Project Two.
+No. Keep using the same personal `it140-projects` repository created for
+Project One.
 
-## Do I create a new repository for the Module Six Milestone?
+## What do I submit in Module Five?
 
-No. The milestone file belongs in the same project repository.
+Project One submits:
 
-## Where is the Module Six code stored?
+- `game_storyboard.md`
+- `game_map.drawio`
+- `move.pseudo`
+- `get_item.pseudo`
 
-Use:
+Follow the current D2L What to Submit instructions for the exact submission
+process.
 
-`prototype/move_between_rooms.py`
+## Should the Module Six prototype use my Project One map?
 
-This keeps the milestone separate from the final Project Two program.
+No. The milestone directions provide a small three-room dragon dictionary for
+the graded prototype. Your Project One movement pseudocode is a useful design
+reference, but the milestone uses the specified sample scenario.
 
-## Where is the final Project Two code stored?
+## What do I submit in Module Six?
 
-Use:
+`move_between_rooms.py` according to the current milestone instructions.
 
-`src/text_based_game.py`
+## Is the Module Six prototype the beginning of my final source file?
 
-## Should I replace my Project One map with the sample dragon map?
+It can provide useful movement, loop, branching, validation, and debugging
+experience. You may reuse/adapt appropriate ideas in Module Seven.
 
-No. The sample materials help explain the expected type of game. Your Project One deliverables should follow the current project directions and use your own theme and game design.
+However, the final game must return to your own Project One world and add the
+requirements that the milestone intentionally omitted.
 
-## Is the Module Six prototype supposed to include items and the villain?
+## Should Project Two still end with `exit`?
 
-The simplified milestone focuses on movement, command handling, looping, validation, and exit behavior. Follow the current Module Six Milestone Guidelines and Rubric for the required prototype scope.
+No. The milestone uses `exit` for its simplified ending. Project Two ends when
+the player wins or loses according to the final project requirements.
 
-## Can I just use my Module Six prototype as Project Two?
+## What do I submit in Module Seven?
 
-No. Project Two adds the complete game requirements, including your own room/item dictionary, inventory behavior, required functions, and win/loss logic.
+`text_based_game.py` according to the current Project Two instructions.
 
-## Does Project Two still use `exit` to end the game?
+## Do I submit the SDWs or test plan?
 
-The Module Six milestone uses a simplified exit condition. Project Two ends when the player wins or loses according to the current Project Two requirements. Review the current Guidelines and Rubric before finalizing the loop.
+They are optional working files in this repository and are not graded
+submissions unless your instructor specifically tells you otherwise.
 
-## Do I submit the GitHub repository link for grading?
+## Can I change my Project One design after feedback?
 
-Follow the current **What to Submit** section in D2L Brightspace. GitHub is used for development and backup; grading and instructor feedback remain in D2L Brightspace.
+Yes. The SDLC is iterative. If instructor feedback or implementation work
+reveals a problem, update the design so the final code remains consistent with
+it.
 
-## Can I edit the SRS or SDD?
+## Why do Project Checks sometimes show a red X while I am working?
 
-No. They are provided course references. Put your own work in the student-editable files identified by the top-level README.
+The workflow evaluates the current graded checkpoint. During a checkpoint, a
+required file may still contain starter TODOs or may not yet differ from the
+starter state. Review the workflow details and finish the checkpoint before
+expecting all checks to pass.
 
-## Do I have to complete the SDW or test plan?
+## Does a green Project Checks run mean the assignment will earn full credit?
 
-They are recommended working aids unless your instructor or current course instructions specifically require them.
-
-## Can I ask for a complete solution in GitHub Discussions?
-
-No. Use Discussions for questions that help you understand the repository or course process without requesting or sharing completed graded solutions.
-
-## What if my local computer setup is causing problems?
-
-The Codio Virtual Desktop (CVD) is the course reference environment. Use the Module One Setup Tasks support guidance and continue coursework in the CVD when a local environment is blocking progress.
+No. The workflow checks basic repository structure and completion signals. It
+does not grade design quality or prove every unique game path works.

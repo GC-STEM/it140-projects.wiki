@@ -1,66 +1,64 @@
 # Git and GitHub Workflow
 
-Git tracks changes in your project files. GitHub stores the remote copy of your personal repository.
+The most important Git rule for the projects sequence is simple:
 
-## Create the Repository Only Once
+> **Use one personal `it140-projects` repository from Module Five through
+> Module Seven.**
 
-Create your personal `it140-projects` repository in Module Five.
+## Why One Repository?
 
-Use that same repository for:
+Later activities depend on earlier artifacts:
 
-- Project One
-- Module Six Milestone
-- Project Two
+- Project Two needs the Project One map and pseudocode.
+- Project Two may reuse/adapt lessons from the Module Six prototype.
+- Instructor feedback can affect later work.
 
-Do not create a separate `it140-projects` repository for each module.
+Keeping everything in one Git history preserves that progression.
 
-## Save Work in Small Checkpoints
+## Save by Checkpoint
 
-A basic checkpoint is:
+### Project One
 
 ```bash
-git status
-git add <files-you-changed>
-git commit -m "Describe the work you completed"
+git add design/game_storyboard.md design/game_map.drawio
+git add design/move.pseudo design/get_item.pseudo
+git commit -m "Complete Project One design"
 git push
 ```
 
-The top-level README provides activity-specific `git add` examples.
-
-## What `git status` Tells You
-
-Use `git status` before committing.
-
-It helps you see:
-
-- Files you changed
-- Files staged for the next commit
-- Untracked files
-- Whether your branch is ahead of or behind the remote
-
-Read the output before running more Git commands.
-
-## Continue on Another Computer
-
-If your personal repository already exists but is not on the computer you are using, clone **your existing personal repository** instead of creating another copy from the course template.
+### Module Six Milestone
 
 ```bash
-cd ~/Repos
-gh repo clone "$(gh api user --jq .login)/it140-projects"
-cd it140-projects
+git add prototype/move_between_rooms.py
+git commit -m "Complete Module Six movement milestone"
+git push
+```
+
+### Project Two
+
+```bash
+git add src/text_based_game.py
+git commit -m "Complete Project Two text game"
+git push
+```
+
+You may also commit optional SDW/test-plan notes when you use them.
+
+## Returning in a Later Module
+
+Do not create another repo from the course template.
+
+Open the existing local repository and run:
+
+```bash
+cd ~/Repos/it140-projects
 git status
 ```
 
-If you already have the repository on both computers, push current work from one computer before pulling or continuing on the other.
-
-## Keep the Repository Private
-
-Your personal project repository contains graded work. Keep it private unless current course policy or your instructor explicitly directs otherwise.
-
-Do not post completed solutions in public Issues or Discussions.
+If you are on another configured computer, clone your **existing personal
+repository** instead of creating a new one.
 
 ## GitHub Is Not the Submission System
 
-A successful `git push` backs up your work to GitHub. It does not submit the activity for grading.
-
-Use D2L Brightspace for each activity's required submission.
+GitHub stores development history and backup copies. Submit graded files in D2L
+Brightspace according to each activity's current What to Submit instructions.

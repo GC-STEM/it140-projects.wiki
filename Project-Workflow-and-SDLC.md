@@ -1,74 +1,82 @@
 # Project Workflow and SDLC
 
-The IT 140 text-game project follows a simplified Software Development Life Cycle (SDLC), but the work is intentionally spread across **three modules**.
+The IT 140 text-game project completes the SDLC **across three modules**, not in
+one assignment.
 
-> **Analyze → Design → Prototype → Construct → Test**
+## The Distributed SDLC
 
-## Module Five: Analyze and Design
+```text
+Module 5                 Module 6                    Module 7
+Analyze → Design    →    Construct → Test       →    Construct → Test
+Project One              Reduced prototype           Complete game
+```
 
-Project One focuses on planning before coding.
+The Module Six prototype is an **incremental construction/testing cycle**. It is
+not a new permanent SDLC phase between Design and Construct.
 
-You create:
+## Module Five | Analyze and Design
 
-- A storyboard that defines the theme, storyline, rooms, items, and villain
-- A world map that shows how the rooms connect and where items/villain belong
-- Pseudocode for moving between rooms
-- Pseudocode for getting an item
+Project One answers:
 
-These are graded design deliverables. They also become the plan you use later.
+- What game are you building?
+- What rooms, items, and villain exist?
+- How are rooms arranged?
+- How should movement work?
+- How should getting an item work?
 
-## Module Six: Prototype
+The four graded design artifacts form the handoff to later implementation.
 
-The milestone gives you a smaller implementation problem: a simplified three-room movement game.
+## Module Six | Construct and Test a Reduced Slice
 
-The prototype helps you practice:
+The milestone intentionally narrows the system to movement among three provided
+rooms plus `exit`.
 
-- Dictionaries
+This lets you practice:
+
+- Dictionary lookup
 - A gameplay loop
 - Decision branching
 - Input validation
+- State updates
 - Debugging
 
-The milestone is not the complete Project Two game. It does not yet include the full item, inventory, villain, or win/loss behavior.
+Items, inventory, villain behavior, and final endings are deferred.
 
-## Module Seven: Construct and Test
+## Module Seven | Construct and Test the Complete System
 
-Project Two combines your own Project One design with the Python concepts you have learned.
+Project Two integrates:
 
-You create the full game using:
+- Your Project One world design
+- Your movement pseudocode
+- Your get-item pseudocode
+- Feedback from Project One
+- Useful programming lessons from Module Six
+- Functions, lists, dictionaries, loops, branching, and validation
 
-- Your own room and item design
-- Functions
-- A room/item dictionary
-- An inventory list
-- A gameplay loop
-- Decision branching
-- Input validation
-- Winning and losing conditions
+The final game ends through the required win/loss rules, not the milestone
+`exit` condition.
 
-Then you test the program against your map and the Project Two requirements.
+## Traceability
 
-## Why Keep Everything in One Repository?
+A useful project question is:
 
-Using one repository lets you see the project as a connected development process rather than three unrelated assignments.
+> Can I point from each requirement to the design that addresses it, the code
+> that implements it, and the test that checks it?
 
-Your repository preserves:
+Examples:
 
-- The original requirements reference
-- Your design decisions
-- The milestone prototype
-- The final program
-- Your testing notes
-- Git history showing how the work developed
+| Requirement | Design | Code | Test |
+| --- | --- | --- | --- |
+| Move north/south/east/west | Map + move pseudocode | Movement branch | Valid/invalid movement cases |
+| Get item | Get-item pseudocode | Item branch + inventory | Valid/invalid item cases |
+| Win before villain | Winnable map | Win/loss logic | Complete winning path |
+| Lose at villain too early | Map/villain placement | Win/loss logic | Complete losing path |
 
-## Three Submission Checkpoints
+## Moving Backward Is Allowed
 
-Using one GitHub repository does **not** mean there is only one submission.
+SDLC work is iterative. If coding exposes an inconsistency in the Project One
+design, revisit the design before continuing.
 
-You still submit each graded activity through D2L Brightspace according to its current **What to Submit** instructions:
-
-1. Project One in Module Five
-2. Module Six Milestone
-3. Project Two in Module Seven
-
-GitHub stores your working project. D2L Brightspace is where grading and instructor feedback occur.
+Likewise, instructor feedback may require a design or code correction before the
+next checkpoint. Keeping all three modules in one repository makes those
+relationships visible.

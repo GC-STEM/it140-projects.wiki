@@ -1,66 +1,75 @@
 # Project Two Final Game
 
-Project Two is where your Project One design becomes the complete Python program.
+Project Two is the **Module Seven final Construct + Test checkpoint**.
 
-## Start From Your Own Design
+## Start From Earlier Work
 
 Before coding, review:
 
-- Storyboard
-- Map
+- Project One storyboard
+- Project One map
 - Move pseudocode
 - Get-item pseudocode
+- Project One instructor feedback
 - Module Six prototype
-- Instructor feedback
+- Module Six instructor feedback
+- Current Project Two Guidelines and Rubric
 
-The sample dragon game demonstrates the required type of behavior, but your final game should use the theme and game world you designed in Project One.
+## Prototype vs Final Game
 
-## Build in Small Pieces
+The milestone teaches implementation skills using sample data. Project Two uses
+**your own game design**.
 
-A large gameplay loop is easier to manage when you add one behavior at a time.
+Replace/expand milestone assumptions:
+
+- Sample dictionary → your Project One rooms/items
+- Movement-only commands → movement + get-item commands
+- No inventory → inventory
+- No villain → villain loss condition
+- `exit` ending → win/loss ending
+- Reduced program → complete integrated game
+
+## Project Two Rubric
+
+| Criterion | Weight |
+| --- | ---: |
+| Functions | 10% |
+| Main Function: Dictionary | 10% |
+| Main Function: Gameplay Loop | 15% |
+| Main Function: Function Calls | 5% |
+| Main Function: Decision Branching | 20% |
+| Input Validation | 20% |
+| Debugging | 10% |
+| Industry Standard Best Practices | 10% |
+
+## Implementation Order
 
 A practical order is:
 
-1. Instructions and status function(s)
-2. Room/item dictionary
-3. Starting room and inventory
-4. Gameplay loop
-5. Movement handling
-6. Get-item handling
-7. Input validation
-8. Win condition
-9. Loss condition
-10. Full playthrough testing
+1. Required identifying comment
+2. Helper function(s)
+3. Final room/item dictionary
+4. Starting room and inventory
+5. Gameplay loop
+6. Function calls/status
+7. Movement handling
+8. Get-item handling
+9. Input validation
+10. Win/loss behavior
+11. Full tests and debugging
 
-Run the program after small changes.
+Run the program after small changes instead of waiting until the whole file is
+complete.
 
-## Reuse Ideas, Not Mistakes, From the Milestone
+## Final Evidence
 
-Your Module Six prototype gives you a tested example of movement, looping, and command handling.
+Before submitting, be able to demonstrate:
 
-Project Two changes the overall ending behavior. The final game ends when the player wins or loses according to the Project Two requirements, not merely because the simplified milestone reaches an `exit` room.
-
-## Functions
-
-Project Two requires one or more functions for the required instructions/status behavior. Keep function responsibilities understandable.
-
-A function should help organize repeated or logically related work. You do not need to create many tiny functions just to make the program look more advanced.
-
-## Final Dictionary
-
-Build the final room and item dictionary from your Project One map.
-
-Check each room for:
-
-- Neighboring directions
-- Item, if any
-- Start-room role
-- Villain-room role
-
-One typo in a room or item name can create behavior that looks like a logic error, so use consistent names across your design and code.
-
-## Before Submission
-
-Do not stop after the program runs once.
-
-Use [[Testing and Debugging]] to test valid commands, invalid commands, inventory changes, a complete win, and a complete loss.
+- Valid movement
+- Invalid movement
+- Valid item collection
+- Invalid item input
+- Inventory updates
+- Required status/instruction output
+- A complete winning path
+- A complete losing path

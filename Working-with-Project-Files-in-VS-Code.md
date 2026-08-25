@@ -1,63 +1,60 @@
 # Working with Project Files in VS Code
 
-The projects repository uses several file types because different SDLC phases use different tools.
+The project repository uses several file types because each module emphasizes a
+different part of the SDLC.
 
-## Markdown (`.md`)
+## Module Five Files
 
-Examples:
+### Markdown (`.md`)
 
-- `README.md`
-- `game_storyboard.md`
-- `text_based_game_sdw.md`
+Use Markdown Preview for the storyboard and repository instructions.
 
-Markdown is plain text with simple formatting marks.
+Useful VS Code actions:
 
-To preview a Markdown file in VS Code, right-click the file and choose **Open Preview**, or use the Markdown preview button when available.
+- Right-click a Markdown file → **Open Preview** or **Open Preview to the Side**
+- Keep instructions visible beside the file you are editing
 
-## Draw.io (`.drawio`)
+### Draw.io (`.drawio`)
 
-The Project One world map uses Draw.io format.
+`design/game_map.drawio` is a graded Project One deliverable.
 
-Open `design/game_map.drawio` in the course IDE. The course setup includes Draw.io integration in VS Code.
+Open it with the Draw.io integration configured by the Module One setup tasks.
+Keep it in `.drawio` format for submission.
 
-Keep the required `.drawio` format. Do not replace the graded map file with only a screenshot, PNG, or PDF unless the current assignment directions explicitly allow that format.
+### Pseudocode (`.pseudo`)
 
-## Pseudocode (`.pseudo`)
+Edit `move.pseudo` and `get_item.pseudo` as structured design text. Use clear
+indentation to make loops and branches understandable.
 
-The course IDE includes pseudocode support for `.pseudo` files.
+Do not convert pseudocode into Python syntax merely because Project Two will be
+written later.
 
-Pseudocode is a design language, not executable Python. Use clear steps, indentation, and course-appropriate keywords to describe logic.
+## Module Six File
 
-## Python (`.py`)
+`prototype/move_between_rooms.py` is the milestone source file.
 
-The milestone and Project Two use Python source files:
-
-- `prototype/move_between_rooms.py`
-- `src/text_based_game.py`
-
-Run Python from the repository root so relative paths in the instructions match your current location.
-
-## Work From the Repository Root
-
-When the Explorer shows `it140-projects` as the top folder, your integrated terminal should normally be able to use paths such as:
-
-```text
-design/game_storyboard.md
-prototype/move_between_rooms.py
-src/text_based_game.py
-```
-
-If a command says a file does not exist, first run:
+Use the terminal to run it repeatedly while developing:
 
 ```bash
-pwd
-git status
+python3 prototype/move_between_rooms.py
 ```
 
-On PowerShell, `Get-Location` can also show the current folder.
+## Module Seven File
 
-## Avoid Editing Course-Managed Files
+`src/text_based_game.py` is the final Project Two source file.
 
-The repository may contain configuration, workflow, or reference files that support the course environment.
+Open earlier design artifacts beside it while coding. The repository is
+structured so you can refer back to the map and pseudocode without leaving VS
+Code.
 
-Edit the student-work files identified by the README. Leave course-managed files unchanged unless the activity specifically tells you to modify them.
+## Explorer Strategy
+
+Expand only the folder for the current checkpoint when the repository feels
+busy:
+
+- M5: `analysis/` + `design/`
+- M6: `prototype/` + `tests/`
+- M7: `design/` + `prototype/` + `src/` + `tests/` as needed
+
+This keeps the three-module repository manageable without creating separate
+repos.
