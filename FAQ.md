@@ -1,68 +1,81 @@
-# FAQ
+# Frequently Asked Questions
 
-## Do I create a new repository in Modules Six and Seven?
+## Do I create a new `it140-projects` repository in Modules Six or Seven?
 
-No. Keep using the same personal `it140-projects` repository created for
-Project One.
+No. You use **one personal `it140-projects` repository across Modules Five, Six, and Seven**.
 
-## What do I submit in Module Five?
+If the repository already exists in your GitHub account, open your existing local clone or clone that existing personal repository onto the device you are using. Do not create another project repository.
 
-Project One submits:
+## Should I Fork the public course repository or click Use this template?
 
-- `game_storyboard.md`
-- `game_map.drawio`
-- `move.pseudo`
-- `get_item.pseudo`
+No. Do **not** use either GitHub UI option.
 
-Follow the current D2L What to Submit instructions for the exact submission
-process.
+Follow the current root README. Its setup commands create the private personal repository and local clone in the form expected by the course workflow.
 
-## Should the Module Six prototype use my Project One map?
+## Which copy of the project should I edit?
 
-No. The milestone directions provide a small three-room dragon dictionary for
-the graded prototype. Your Project One movement pseudocode is a useful design
-reference, but the milestone uses the specified sample scenario.
+Edit the **local clone of your personal repository**, normally:
 
-## What do I submit in Module Six?
+`~/Repos/it140-projects`
 
-`move_between_rooms.py` according to the current milestone instructions.
+The public `GC-STEM/it140-projects` repository provides course starter files and instructions. You do not edit that public copy.
 
-## Is the Module Six prototype the beginning of my final source file?
+## Where are the exact Git commands?
 
-It can provide useful movement, loop, branching, validation, and debugging
-experience. You may reuse/adapt appropriate ideas in Module Seven.
+Use the current root README:
 
-However, the final game must return to your own Project One world and add the
-requirements that the milestone intentionally omitted.
+https://github.com/GC-STEM/it140-projects
 
-## Should Project Two still end with `exit`?
+The wiki explains concepts. The README owns the current executable command blocks because those commands are maintained and tested with the repository.
 
-No. The milestone uses `exit` for its simplified ending. Project Two ends when
-the player wins or loses according to the final project requirements.
+## Does `git push` submit my assignment?
 
-## What do I submit in Module Seven?
+No.
 
-`text_based_game.py` according to the current Project Two instructions.
+`git push` uploads committed work to your private personal GitHub repository and starts the applicable GitHub Actions checks. You must still submit the files required by the current D2L Brightspace **Guidelines and Rubric**.
 
-## Do I submit the SDWs or test plan?
+## What does a green Project checkpoint check mean?
 
-They are optional working files in this repository and are not graded
-submissions unless your instructor specifically tells you otherwise.
+It means the automated checks passed for the repository state they inspect.
 
-## Can I change my Project One design after feedback?
+It does **not** prove that every rubric criterion is satisfied, that your map is winnable, that every game path works, or that the project was submitted.
 
-Yes. The SDLC is iterative. If instructor feedback or implementation work
-reveals a problem, update the design so the final code remains consistent with
-it.
+Continue to test your work against the assignment requirements.
 
-## Why do Project Checks sometimes show a red X while I am working?
+## What should I do if the Project checkpoint check is red?
 
-The workflow evaluates the current graded checkpoint. During a checkpoint, a
-required file may still contain starter TODOs or may not yet differ from the
-starter state. Review the workflow details and finish the checkpoint before
-expecting all checks to pass.
+Open:
 
-## Does a green Project Checks run mean the assignment will earn full credit?
+**Actions → IT 140 Checks → Project checkpoint check**
 
-No. The workflow checks basic repository structure and completion signals. It
-does not grade design quality or prove every unique game path works.
+Read the summary. If it identifies a problem in a student-editable project file, correct that file and push a new commit. If the problem appears to be in a course-managed workflow, starter file, or instruction, report it through the repository's **Issues** area.
+
+## Can I work on the project from more than one device?
+
+Yes, but using one device is simpler and reduces synchronization problems.
+
+If you switch devices, commit and push before leaving the first device, then pull the current work on the other device before editing. Use the same personal GitHub repository on every device.
+
+If Git reports a synchronization or fast-forward problem, stop making changes and get help rather than trying random Git repair commands.
+
+## VS Code opened in Restricted Mode. What should I do?
+
+Your `~/Repos` folder should normally already be trusted after Module One setup.
+
+Follow the root README's current Workspace Trust instructions. Trust the entire **Repos** folder rather than only `it140-projects` so VS Code can use the course workspace settings and recommended extensions normally.
+
+## I use Windows. Which terminal should I use for README command blocks?
+
+Run command blocks labeled `bash` in **Git Bash**, not PowerShell or Command Prompt.
+
+## A course extension or development tool is missing. Where do I get help?
+
+Use the Module One **Setup Problems and Support** guidance:
+
+https://github.com/GC-STEM/it140-m1-setup-tasks/wiki/Setup-Problems-and-Support
+
+Do not make random system or package-manager repairs unless the course instructions or technical support direct you to do so.
+
+## Where should I ask a question about grading or my individual project?
+
+Contact your instructor through the course-approved D2L Brightspace channel. GitHub Issues and Discussions are for repository-related technical problems and general repository questions, not private grading discussions.
