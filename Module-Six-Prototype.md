@@ -12,22 +12,22 @@ important slice working first.
 
 ## Included
 
-- Provided three-room dragon dictionary
-- Current-room output
-- Movement commands
-- `exit`
-- Gameplay loop
-- Decision branching
-- Input validation
-- Debugging/readability
+* Provided three-room dragon dictionary
+* Current-room output
+* Movement commands
+* `exit`
+* Gameplay loop
+* Decision branching
+* Input validation
+* Debugging/readability
 
 ## Not Included Yet
 
-- Your Project One map
-- Items/inventory
-- Villain
-- Get-item commands
-- Final win/loss logic
+* Your Project One map
+* Items/inventory
+* Villain
+* Get-item commands
+* Final win/loss logic
 
 ## Milestone Rubric
 
@@ -52,14 +52,14 @@ Rubric and uses the provided small dictionary.
 
 Carry forward:
 
-- Programming patterns that worked
-- Debugging lessons
-- Instructor feedback
+* Programming patterns that worked
+* Debugging lessons
+* Instructor feedback
 
 Do not carry forward as final requirements:
 
-- The three-room sample world
-- The movement-only scope
-- The `exit` ending
+* The three-room sample world
+* The movement-only scope
+* The `exit` ending
 
 Project Two returns to your own Project One design and expands the system.

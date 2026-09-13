@@ -6,9 +6,9 @@ This page explains how the IT 140 Projects repository fits into Visual Studio Co
 
 You use the same personal `it140-projects` repository across:
 
-- **Module Five** — Project One design
-- **Module Six** — milestone prototype
-- **Module Seven** — Project Two final game
+* **Module Five** — Project One design
+* **Module Six** — milestone prototype
+* **Module Seven** — Project Two final game
 
 Do not create a new project repository for each module.
 
@@ -26,11 +26,11 @@ Open the repository root in VS Code rather than opening only one project file or
 
 The repository contains folders such as:
 
-- `analysis/` — shared requirements
-- `design/` — Project One design work
-- `prototype/` — Module Six milestone work
-- `src/` — Project Two final game work
-- `tests/` — testing resources
+* `analysis/` — shared requirements
+* `design/` — Project One design work
+* `prototype/` — Module Six milestone work
+* `src/` — Project Two final game work
+* `tests/` — testing resources
 
 The exact graded files differ by module. Follow the current D2L Brightspace Guidelines and Rubric and the root README for the module you are completing.
 
@@ -54,12 +54,12 @@ The exact commands remain in the root README because those command blocks are ma
 
 The course workspace recommends extensions that support the file types used throughout the project, including:
 
-- Python development, debugging, and environment support
-- Ruff code-quality feedback
-- Pseudocode viewing and editing
-- Draw.io diagram viewing and editing
-- Markdown editing and preview support
-- Spelling support for comments and documentation
+* Python development, debugging, and environment support
+* Ruff code-quality feedback
+* Pseudocode viewing and editing
+* Draw.io diagram viewing and editing
+* Markdown editing and preview support
+* Spelling support for comments and documentation
 
 You do not need to memorize the extension list. If VS Code shows **Workspace Recommendations**, those recommendations come from the course repository configuration.
 

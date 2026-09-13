@@ -20,9 +20,9 @@ Create your personal `it140-projects` repository when the course instructions fi
 
 Then keep using that same repository for:
 
-- Project One in Module Five
-- The milestone in Module Six
-- Project Two in Module Seven
+* Project One in Module Five
+* The milestone in Module Six
+* Project Two in Module Seven
 
 If your personal repository already exists, open or clone that existing personal repository. Do not create another project repository for a later module.
 
@@ -32,10 +32,10 @@ Saving a file in VS Code changes your local clone. Git then lets you save a hist
 
 The usual ideas are:
 
-- `git status` — review local changes
-- `git add` — select student-editable files to save in the next commit
-- `git commit` — save a snapshot in the local Git history
-- `git push` — upload committed work to your personal GitHub repository
+* `git status` — review local changes
+* `git add` — select student-editable files to save in the next commit
+* `git commit` — save a snapshot in the local Git history
+* `git push` — upload committed work to your personal GitHub repository
 
 Use the exact commands in the current root README. The README command blocks are tested with the repository and may change as the course workflow improves.
 
@@ -59,9 +59,9 @@ The root README contains the current tested multi-device commands.
 
 Each push to your personal repository runs **IT 140 Checks** on GitHub. The student-facing **Project checkpoint check** understands that this repository develops across three course checkpoints:
 
-- **Module Five:** after Project One graded work begins, all four Project One design files are expected to be completed.
-- **Module Six:** after the milestone source changes, Project One must remain complete and the milestone prototype is expected to be completed.
-- **Module Seven:** earlier project work remains required and the final game source is evaluated for the final checkpoint.
+* **Module Five:** after Project One graded work begins, all four Project One design files are expected to be completed.
+* **Module Six:** after the milestone source changes, Project One must remain complete and the milestone prototype is expected to be completed.
+* **Module Seven:** earlier project work remains required and the final game source is evaluated for the final checkpoint.
 
 To review feedback:
 

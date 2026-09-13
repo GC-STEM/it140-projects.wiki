@@ -6,14 +6,14 @@ Project Two is the **Module Seven final Construct + Test checkpoint**.
 
 Before coding, review:
 
-- Project One storyboard
-- Project One map
-- Move pseudocode
-- Get-item pseudocode
-- Project One instructor feedback
-- Module Six prototype
-- Module Six instructor feedback
-- Current Project Two Guidelines and Rubric
+* Project One storyboard
+* Project One map
+* Move pseudocode
+* Get-item pseudocode
+* Project One instructor feedback
+* Module Six prototype
+* Module Six instructor feedback
+* Current Project Two Guidelines and Rubric
 
 ## Prototype vs Final Game
 
@@ -22,12 +22,12 @@ The milestone teaches implementation skills using sample data. Project Two uses
 
 Replace/expand milestone assumptions:
 
-- Sample dictionary → your Project One rooms/items
-- Movement-only commands → movement + get-item commands
-- No inventory → inventory
-- No villain → villain loss condition
-- `exit` ending → win/loss ending
-- Reduced program → complete integrated game
+* Sample dictionary → your Project One rooms/items
+* Movement-only commands → movement + get-item commands
+* No inventory → inventory
+* No villain → villain loss condition
+* `exit` ending → win/loss ending
+* Reduced program → complete integrated game
 
 ## Project Two Rubric
 
@@ -65,11 +65,11 @@ complete.
 
 Before submitting, be able to demonstrate:
 
-- Valid movement
-- Invalid movement
-- Valid item collection
-- Invalid item input
-- Inventory updates
-- Required status/instruction output
-- A complete winning path
-- A complete losing path
+* Valid movement
+* Invalid movement
+* Valid item collection
+* Invalid item input
+* Inventory updates
+* Required status/instruction output
+* A complete winning path
+* A complete losing path

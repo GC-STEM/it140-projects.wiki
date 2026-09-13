@@ -18,11 +18,11 @@ not a new permanent SDLC phase between Design and Construct.
 
 Project One answers:
 
-- What game are you building?
-- What rooms, items, and villain exist?
-- How are rooms arranged?
-- How should movement work?
-- How should getting an item work?
+* What game are you building?
+* What rooms, items, and villain exist?
+* How are rooms arranged?
+* How should movement work?
+* How should getting an item work?
 
 The four graded design artifacts form the handoff to later implementation.
 
@@ -33,12 +33,12 @@ rooms plus `exit`.
 
 This lets you practice:
 
-- Dictionary lookup
-- A gameplay loop
-- Decision branching
-- Input validation
-- State updates
-- Debugging
+* Dictionary lookup
+* A gameplay loop
+* Decision branching
+* Input validation
+* State updates
+* Debugging
 
 Items, inventory, villain behavior, and final endings are deferred.
 
@@ -46,12 +46,12 @@ Items, inventory, villain behavior, and final endings are deferred.
 
 Project Two integrates:
 
-- Your Project One world design
-- Your movement pseudocode
-- Your get-item pseudocode
-- Feedback from Project One
-- Useful programming lessons from Module Six
-- Functions, lists, dictionaries, loops, branching, and validation
+* Your Project One world design
+* Your movement pseudocode
+* Your get-item pseudocode
+* Feedback from Project One
+* Useful programming lessons from Module Six
+* Functions, lists, dictionaries, loops, branching, and validation
 
 The final game ends through the required win/loss rules, not the milestone
 `exit` condition.

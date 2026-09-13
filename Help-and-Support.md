@@ -32,8 +32,8 @@ Open your personal repository and review:
 
 Read the summary before changing files.
 
-- If the check identifies a problem in your student-editable work, correct that work and push the new commit.
-- If the failure appears to come from a course-managed workflow, starter file, README, or configuration, report the repository problem through **Issues**.
+* If the check identifies a problem in your student-editable work, correct that work and push the new commit.
+* If the failure appears to come from a course-managed workflow, starter file, README, or configuration, report the repository problem through **Issues**.
 
 A green check is not a grade and does not submit the project.
 
@@ -45,11 +45,11 @@ https://github.com/GC-STEM/it140-projects/issues
 
 Include:
 
-- The module or project step you were completing
-- What you expected to happen
-- What actually happened
-- The exact error message or relevant Actions summary
-- Your operating environment when relevant
+* The module or project step you were completing
+* What you expected to happen
+* What actually happened
+* The exact error message or relevant Actions summary
+* Your operating environment when relevant
 
 Do not post complete graded solutions.
 
@@ -69,21 +69,21 @@ Ask for explanations and hints that help you discover your own solution rather t
 
 Contact your instructor through the course-approved D2L Brightspace channel for questions about:
 
-- What must be submitted
-- Assignment deadlines
-- Grades
-- Rubric feedback
-- Accommodations
-- Your individual graded work
+* What must be submitted
+* Assignment deadlines
+* Grades
+* Rubric feedback
+* Accommodations
+* Your individual graded work
 
 ## Protect Private and Graded Information
 
 Do not post publicly:
 
-- Passwords or authentication codes
-- GitHub tokens or recovery codes
-- Student identification information
-- Private contact information
-- Complete graded project solutions
+* Passwords or authentication codes
+* GitHub tokens or recovery codes
+* Student identification information
+* Private contact information
+* Complete graded project solutions
 
 Review screenshots before posting them because they may contain private information outside the area you intended to show.

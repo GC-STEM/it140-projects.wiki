@@ -14,13 +14,13 @@ code is not the graded deliverable yet.
 
 The design must establish your own game world, including:
 
-- Theme and storyline
-- At least eight rooms
-- At least six items for the minimum eight-room design
-- One item in every room except the start room and villain room
-- Start room with no item
-- Villain room with no item
-- Winnable placement of rooms/items/villain
+* Theme and storyline
+* At least eight rooms
+* At least six items for the minimum eight-room design
+* One item in every room except the start room and villain room
+* Start room with no item
+* Villain room with no item
+* Winnable placement of rooms/items/villain
 
 The map later becomes the main source for the Project Two room/item dictionary.
 
@@ -28,12 +28,12 @@ The map later becomes the main source for the Project Two room/item dictionary.
 
 The course provides flowcharts for these processes. Use them to reason about:
 
-- Input
-- Validation
-- Valid and invalid paths
-- Output
-- Decision branching
-- Repetition
+* Input
+* Validation
+* Valid and invalid paths
+* Output
+* Decision branching
+* Repetition
 
 Write pseudocode, not Python.
 
@@ -58,9 +58,9 @@ step.
 
 ## What Happens to the Design Later?
 
-- **Module Six:** `move.pseudo` helps you think about a reduced movement
+* **Module Six:** `move.pseudo` helps you think about a reduced movement
   implementation, but the milestone uses its own sample dictionary.
-- **Module Seven:** all four Project One artifacts return as implementation
+* **Module Seven:** all four Project One artifacts return as implementation
   inputs for the final game.
 
 Do not overwrite your design with the milestone sample world.

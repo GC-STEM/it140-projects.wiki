@@ -8,9 +8,9 @@ Testing asks whether your work behaves as the assignment requires.
 
 The emphasis changes by checkpoint:
 
-- **Module Five — Design:** review whether the map, room/item relationships, flowcharts, and pseudocode describe a complete and consistent game design.
-- **Module Six — Prototype:** run and test the movement prototype required by the milestone.
-- **Module Seven — Final game:** run repeated playthroughs and test the complete game behavior against the Project Two requirements.
+* **Module Five — Design:** review whether the map, room/item relationships, flowcharts, and pseudocode describe a complete and consistent game design.
+* **Module Six — Prototype:** run and test the movement prototype required by the milestone.
+* **Module Seven — Final game:** run repeated playthroughs and test the complete game behavior against the Project Two requirements.
 
 Always use the current D2L Brightspace **Guidelines and Rubric** as the authoritative requirements source.
 
@@ -33,12 +33,12 @@ For Project Two, do more than confirm that the program starts.
 
 Your manual testing should cover the behaviors required by the current assignment, such as:
 
-- Moving through rooms as designed
-- Collecting items as required
-- Handling the villain or ending condition correctly
-- Displaying the required game information
-- Preventing or handling invalid commands as required by the assignment
-- Reaching expected win or loss outcomes
+* Moving through rooms as designed
+* Collecting items as required
+* Handling the villain or ending condition correctly
+* Displaying the required game information
+* Preventing or handling invalid commands as required by the assignment
+* Reaching expected win or loss outcomes
 
 Test more than one route through the game when the design allows different paths.
 
@@ -48,17 +48,17 @@ Each push to your personal repository runs **IT 140 Checks**. The student-facing
 
 The check understands the progression:
 
-- Project One design work in Module Five
-- The milestone prototype in Module Six
-- The final source in Module Seven
+* Project One design work in Module Five
+* The milestone prototype in Module Six
+* The final source in Module Seven
 
 A green result is useful evidence that the automated checks it performs passed. It is **not** proof that:
 
-- Your map is winnable
-- Your design satisfies every rubric criterion
-- Every path through your game is correct
-- Your final game meets every requirement
-- Your assignment was submitted
+* Your map is winnable
+* Your design satisfies every rubric criterion
+* Every path through your game is correct
+* Your final game meets every requirement
+* Your assignment was submitted
 
 Manual requirement-based testing is still required.
 
@@ -70,10 +70,10 @@ Read the check summary before changing anything.
 
 Ask:
 
-- Does the message identify a student-editable file I need to correct?
-- Does it say a required project file is missing or still in its starter state?
-- Does it identify a syntax or basic structure problem?
-- Or does the failure appear to come from a course-managed workflow or support file?
+* Does the message identify a student-editable file I need to correct?
+* Does it say a required project file is missing or still in its starter state?
+* Does it identify a syntax or basic structure problem?
+* Or does the failure appear to come from a course-managed workflow or support file?
 
 Correct your own project file when the feedback identifies a student-work problem. If the failure appears to be a repository or workflow problem, report it through the course repository's **Issues** area rather than editing course-managed files.
 

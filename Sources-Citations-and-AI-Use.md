@@ -7,11 +7,11 @@ Those instructions are authoritative.
 
 The project uses several provided resources, such as:
 
-- Guidelines and Rubrics
-- Sample Dragon Text Game storyboard/output/walkthrough resources
-- Project One flowcharts
-- Module Six simplified-game resources
-- Project Two sample flowchart/output resources
+* Guidelines and Rubrics
+* Sample Dragon Text Game storyboard/output/walkthrough resources
+* Project One flowcharts
+* Module Six simplified-game resources
+* Project Two sample flowchart/output resources
 
 Use them to understand the expected type of behavior. Do not replace your own
 Project One game design with the sample dragon game's names and world.
